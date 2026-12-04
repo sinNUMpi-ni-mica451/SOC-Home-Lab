@@ -1,4 +1,4 @@
-# Splunk Enterprise Server Setup Guide
+# Splunk Enterprise Server Setup 
 
 ## Project Overview
 This project documents the deployment and configuration of a **Splunk Enterprise** server within a simulated Active Directory (AD) and Digital Forensics and Incident Response (DFIR) home lab environment (`My DFIR`). The primary goal of this setup is to establish a centralized Security Information and Event Management (SIEM) system capable of ingesting, indexing, and analyzing security logs from endpoints (such as Windows 11 clients via Splunk Universal Forwarder and Sysmon) and Active Directory domain controllers to detect and investigate simulated cyberattacks.
