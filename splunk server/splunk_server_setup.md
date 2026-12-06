@@ -57,7 +57,26 @@ Assign a static IP address (`192.168.10.10`) so log forwarders always have a con
          set-name: enp0s3
    ```
    *(Note: Ensure there are no extra dots in IP addresses, trailing spaces, or brackets around the `via` gateway IP).*
-3. Apply the configuration (`sudo netplan apply`) and verify the IP assignment and external connectivity:
+ ```
+Spaces:
+0 spaces: network:
+2 spaces: version: 2
+2 spaces: ethernets:
+4 spaces: enp0s3:
+6 spaces: dhcp4: false
+6 spaces: dhcp6: false
+6 spaces: addresses: [192.168.10.10/24] (make sure to delete the extra dot in 192..168)
+6 spaces: nameservers:
+8 spaces: addresses: (delete the red spaces at the end)
+6 spaces: routes:
+8 spaces: - to: default (add a space between - and to)
+10 spaces: via: 192.168.10.1 (delete the [ and ] brackets)
+6 spaces: match:
+8 spaces: macaddress: 08:00:27:8c:d3:72
+6 spaces: set-name: enp0s3
+ ```
+
+4. Apply the configuration (`sudo netplan apply`) and verify the IP assignment and external connectivity:
    ```bash
    ip a
    ping google.com
