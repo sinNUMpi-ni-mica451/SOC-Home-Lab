@@ -16,7 +16,7 @@ A simulated enterprise network built to practice **Digital Forensics & Incident 
 
 ## 🏗 Architecture Overview
 
-![Network Architecture Diagram]<img width="514" height="557" alt="Active Directory drawio" src="https://github.com/user-attachments/assets/da3f2aa0-8de8-4619-94ac-074df717aa1c" />
+<a href ="Active Directory.drawio.png"> Network Architecture Diagram </a>
 
 
 The environment operates on an isolated internal subnet (`192.168.10.0/24`) routed through a virtual switch and gateway to simulate a corporate Active Directory domain (**My DFIR**).
