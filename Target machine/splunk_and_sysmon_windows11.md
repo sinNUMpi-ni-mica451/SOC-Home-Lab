@@ -79,7 +79,9 @@ The Splunk Universal Forwarder is a lightweight agent responsible for collecting
 1. **Download the Installer:**
    * On the Windows 11 VM, visit the [Splunk Universal Forwarder Download Page](https://www.splunk.com/en_us/download.html) and download the **Windows 64-bit `.msi`** installer.
    * *Alternative:* If internet access is restricted in your isolated lab network, download the `.msi` on your host machine and transfer it via a VirtualBox Shared Folder (e.g., `\\VBoxSvr\splunk_forwarder`).
-    * <a href = "Extras/virtualbox_shared_folder_guide.md"> View my shared folder guide </a>
+    * <a href = " System-Administration/Extras
+/virtualbox_shared_folder_guide.md"> View my shared folder guide </a>
+   
 2. **Run the Setup Wizard:**
    * Launch the `.msi` installer and check the box to **Accept the License Agreement**.
    * Ensure **An on-premises Splunk Enterprise instance** is selected, then click **Next**.
