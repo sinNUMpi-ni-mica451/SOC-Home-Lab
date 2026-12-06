@@ -35,7 +35,7 @@ The environment operates on an isolated internal subnet (`192.168.10.0/24`) rout
 | :--- | :--- | :--- | :--- |
 | **Domain Controller** | Windows Server | `192.168.10.7` | Active Directory Domain Services (AD DS), DNS, Splunk Universal Forwarder |
 | **SIEM Server** | Linux / Windows | `192.168.10.10` | Splunk Enterprise (Indexer & Search Head) |
-| **Client Workstation** | Windows 11 | `DHCP` | Domain-joined endpoint, Sysmon, Splunk Universal Forwarder |
+| **Client Workstation** (Target) | Windows 11 | `DHCP` | Domain-joined endpoint, Sysmon, Splunk Universal Forwarder |
 | **Attacker Machine** | Kali Linux | `192.168.10.250` | Red team / adversary simulation tools (Nmap, Impacket, Metasploit, etc.) |
 
 ---
