@@ -3,12 +3,12 @@
 ## Project Overview
 This project documents the deployment and configuration of a Windows 11 endpoint within a virtualized cybersecurity lab environment. The objective is to establish centralized log collection and advanced endpoint telemetry by connecting a Windows 11 target machine to an Ubuntu-based Splunk Enterprise SIEM server (`192.168.10.10`). 
 
-By deploying **Microsoft Sysmon** (System Monitor) with a modular configuration alongside the **Splunk Universal Forwarder**, this setup captures granular system activities—such as process creation, network connections, and registry modifications—and forwards them to Splunk for real-time monitoring, threat hunting, and incident response.
+By deploying **Microsoft Sysmon** (System Monitor) with a modular configuration alongside the **Splunk Universal Forwarder**, this setup captures granular system activities—such as process creation, network connections, and registry modifications and forwards them to Splunk for real-time monitoring, threat hunting, and incident response.
 
 ---
 
 ## Phase 1: Windows 11 Virtual Machine Provisioning
-Before installing monitoring agents, a dedicated Windows 11 target virtual machine must be provisioned in Oracle VirtualBox.
+Before installing monitoring agents, a dedicated Windows 11 target virtual machine must be prepared in Oracle VirtualBox.
 
 1. **Create the Virtual Machine:**
    * Open VirtualBox and create a new VM named `Windows 11`.
