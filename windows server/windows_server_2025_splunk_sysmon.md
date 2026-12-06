@@ -58,7 +58,7 @@ Confirm that the server has received the expected IP address within your NAT Net
 With the operating system and network ready, install Sysmon (using a robust configuration file like SwiftOnSecurity) and the Splunk Universal Forwarder to ship logs to your Splunk indexer.
 * The installation and configuration steps on Windows Server 2025 are identical to the Windows 11 endpoint setup.
 * Follow the previous guide here:
-* <a href = " Target machine/splunk_and_sysmon_windows11.md"> Windows 11 Splunk & Sysmon Guide part 1 </a>
+* <a href = "Target machine/splunk_and_sysmon_windows11.md"> Windows 11 Splunk & Sysmon Guide part 1 </a>
 * <a href = " Target machine/splunk_and_sysmon_windows11.md"> Windows 11 Splunk & Sysmon Guide part 2 </a>
 
 > **Note:** Because the `endpoint` index and Splunk receiving port (`9997`) were already configured on the Splunk Enterprise server during the Windows 11 setup, you can **skip** those server-side steps and proceed directly to verifying log ingestion.
