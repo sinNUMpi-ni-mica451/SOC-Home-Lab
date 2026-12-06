@@ -1,4 +1,7 @@
 # SOC-Home-Lab
 
+<img width="514" height="557" alt="Active Directory drawio" src="https://github.com/user-attachments/assets/3d498b07-75f0-48db-bc5d-0dd624f06117" />
+
+
  ## 1. <a href="splunk server/splunk_server_setup.md"> Setup a splunk server </a>
- 
+## 2. <a href="">Setup splunk and sysmon in target machine </a>
