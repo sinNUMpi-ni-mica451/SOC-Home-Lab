@@ -41,7 +41,12 @@ If the virtual machine experiences crashes, freezes, or severe sluggishness duri
 3. Increase the **Number of CPUs** from `1` to `3` (ensuring the slider stays within the green recommended zone) and keep the **Processing Cap** at `100%`.
 4. Click **OK** and boot the machine back up.
 
-### 5. Verify and Configure Network IP Addressing
+### 5. Change PC name 
+This is optional but we change PC name to make it easier to remember and configure.
+1. Go to **Settings> System> Rename**
+2. Restart PC after rename.
+
+### 6. Verify and Configure Network IP Addressing
 Confirm that the server has received the expected IP address within your NAT Network subnet:
 1. Open **PowerShell** as Administrator and run the following command:
    ```powershell
@@ -54,7 +59,7 @@ Confirm that the server has received the expected IP address within your NAT Net
    * **Default gateway:** `10.0.2.2` *(or your specific NAT network gateway, e.g., `192.168.10.1`)*
    * **Preferred DNS server:** `8.8.8.8`
 
-### 6. Install and Configure Sysmon & Splunk Universal Forwarder
+### 7. Install and Configure Sysmon & Splunk Universal Forwarder
 With the operating system and network ready, install Sysmon (using a robust configuration file like SwiftOnSecurity) and the Splunk Universal Forwarder to ship logs to your Splunk indexer.
 * The installation and configuration steps on Windows Server 2025 are identical to the Windows 11 endpoint setup.
 * Follow the previous guide here:
@@ -63,7 +68,7 @@ With the operating system and network ready, install Sysmon (using a robust conf
 
 > **Note:** Because the `endpoint` index and Splunk receiving port (`9997`) were already configured on the Splunk Enterprise server during the Windows 11 setup, you can **skip** those server-side steps and proceed directly to verifying log ingestion.
 
-### 7. Verify Log Ingestion in Splunk
+### 8. Verify Log Ingestion in Splunk
 1. Log into your **Splunk Web** interface and open the **Search & Reporting** app.
 2. Run the following search query:
    ```spl
