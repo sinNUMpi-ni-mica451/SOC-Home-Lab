@@ -13,7 +13,7 @@ A simulated enterprise network built to practice **Digital Forensics & Incident 
 ## 4. <a href="windows server/windows_server_2025_splunk_sysmon.md"> Setup splunk and sysmon on Windows Server </a> 
 ## 5. <a href="windows server/windows_server_active_directory_config_and_install.md"> Install and configure Active Directory on Windows Server </a>
 ## 6. <a href="Target machine/join_target_machine_to_windows_server_2025.md"> Join Target Machine to Windows Server Domain </a>
-## 7. <a href=""> Brute force attack using Kali Linux </a> 
+## 7. <a href="Kali Linux/kali-linux-rdp-brute-force-splunk-detection-lab.md"> Brute force attack using Kali Linux </a> 
 ---
 
 ## 🏗 Architecture Overview
